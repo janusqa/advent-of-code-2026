@@ -1,5 +1,3 @@
-use crate::day01::input;
-
-pub fn part_a() -> i32 {
+pub fn part_a(contents: &str) -> i32 {
     return 0;
 }

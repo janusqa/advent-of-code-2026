@@ -1,5 +1,3 @@
-use super::input;
-
-pub fn part_b() -> i32 {
+pub fn part_b(contents: &str) -> i32 {
     return 0;
 }
