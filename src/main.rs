@@ -1,4 +1,4 @@
-use std::process;
+use std::{env, process};
 
 mod day01;
 mod day02;
@@ -14,9 +14,15 @@ mod day11;
 mod day12;
 
 fn main() {
-    const DAY: i32 = 25;
+    let day: u32 = env::args()
+        .nth(1)
+        .and_then(|s| s.parse().ok())
+        .unwrap_or_else(|| {
+            eprintln!("Usage: cargo run -- <day>");
+            process::exit(1);
+        });
 
-    match DAY {
+    match day {
         1 => day01::solution(),
         2 => day02::solution(),
         3 => day03::solution(),
