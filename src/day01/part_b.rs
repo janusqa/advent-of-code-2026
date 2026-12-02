@@ -12,7 +12,7 @@ pub fn part_b(contents: &str) -> u64 {
     }
 
     let mut sorted: Vec<(&str, u32)> = counts.into_iter().collect();
-    sorted.sort_by(|a, b| a.1.cmp(&b.1)); // b before a = descending
+    sorted.sort_by(|a, b| a.1.cmp(&b.1)); // a before b = ascending
 
     // print the results
     let answer = sorted
