@@ -11,5 +11,5 @@ pub fn part_b(contents: &str) -> i32 {
 
     prog.sort_by_key(|&c| order.find(c).unwrap());
 
-    return part_a(&prog.iter().collect::<String>());
+    part_a(&prog.iter().collect::<String>())
 }
